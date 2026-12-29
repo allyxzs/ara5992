@@ -1,0 +1,33 @@
+{
+ "n": 5992,
+ "name": "Rural Energy & Autonomy Chronicler",
+ "function": "Diary of generator, battery and solar panel",
+ "palette": "#118ab2",
+ "layout": "barn",
+ "port": 59920,
+ "defaults": [
+  60.0,
+  15.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  45.0,
+  5.0,
+  42.0,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (energy tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 14 L34 66 h22 L48 106 L88 50 H64 Z\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
