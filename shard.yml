@@ -1,0 +1,10 @@
+name: ara5992
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Energy & Autonomy Chronicler — Diary of generator, battery and solar panel (ARA 5992, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5992:
+    main: src/main.cr
